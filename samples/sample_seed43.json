@@ -1,0 +1,29 @@
+{
+ "text": "累了的话，就靠在我肩上休息一会儿吧。今天也辛苦了。",
+ "weight": "G:\\Desktop\\大肥鱼工作区\\gpt\\bailu-sovits\\weights\\bailu_e8_s168.pth",
+ "weight_sha256": "86b8ab6c04666018d48c3f669a260bffa93ff7be91a1461370dee5fe4540dfa2",
+ "seed": 43,
+ "reference": "G:\\Desktop\\大肥鱼工作区\\gpt\\bailu-sovits\\reference\\bailu_ref_v2.wav",
+ "ref_sha256": "5c0c880b4e3e751d9aa56c6982a8dc96e80d3ed5f49178411ae59cde0eb0438f",
+ "prompt_text": "不过也就一方小小的天地，却感觉可以比平时更加自由的呼吸。",
+ "version": "v1",
+ "sample_rate": 32000,
+ "speed": 1.0,
+ "sample": {
+  "top_k": 15,
+  "top_p": 1.0,
+  "temperature": 1.0
+ },
+ "output_padding_ms": 0,
+ "chunks": [
+  {
+   "index": 1,
+   "text": "累了的话，就靠在我肩上休息一会儿吧。今天也辛苦了。",
+   "seconds": 4.44,
+   "gap_ms_after": 0
+  }
+ ],
+ "seconds": 4.44,
+ "wav_sha256": "7ff153d715ddc5f9743f62ab888162e97eb79780c871544d9187eca9cb4007ef",
+ "note": "Inter-chunk zeros are editorial pauses inserted by tts.py."
+}
